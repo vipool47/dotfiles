@@ -2,7 +2,7 @@
 
 My personal Fedora + GNOME setup : clean, minimal and tailored to my workflow.
 
-A collection of my configurations, desktop customizations and application settings. Always evolving as my workflow changes.
+A collection of my personal configurations, desktop customizations and application settings, updated as my workflow evolves.
 
 ## ⚙️ Setup
 
@@ -28,7 +28,6 @@ A collection of my configurations, desktop customizations and application settin
 - Just Perfection
 - Advanced Media Controller
 - Tasks in Panel
-- Tiling Shell
 - Vitals
 - Widgets (by distro)
 
@@ -40,8 +39,8 @@ A collection of my configurations, desktop customizations and application settin
 ### Shell-theme
 ![Desktop](screenshots/shell-theme.png)
 
-### Ghostty & Cava
-![Ghostty](screenshots/ghostty.png)
+### Cava
+![Ghostty](screenshots/cava.png)
 
 ### Fastfetch
 ![Fastfetch](screenshots/fastfetch.png)
@@ -57,6 +56,8 @@ A collection of my configurations, desktop customizations and application settin
 
 ### Firefox
 ![Firefox](screenshots/firefox.png)
+
+![Firefox](screenshots/firefox2.png)
 
 ## 📂 What's Inside
 
@@ -78,16 +79,13 @@ Check out my [**GNOME Top Panel Customization Guide**](TOP-PANEL.md) for step-by
 
 ## Restoring GNOME Settings 
 
-Install the relevant extensions first, then import their settings using Dconf.
+Install the relevant extensions first, then import their settings using Dconf.(take backup of your configs first)
 
-Example — restoring Dash to Dock:
+Example: restoring Dash to Dock:
 
 ```bash
 dconf load /org/gnome/shell/extensions/dash-to-dock/ < gnome/dash-to-dock.ini
 ```
-
-Compatibility may vary across GNOME and extension versions so keep backup of your configs.
-
 
 ## ⭐ Like This Setup?
 
